@@ -1,0 +1,9 @@
+Workspace {
+    members: ["showcase"]
+    grants: [
+        Grant { via: ["blood_agents", "http", "schedule"], caps: [.Clock] }
+        Grant { via: ["blood_agents", "http", "tls"], caps: [.Fs] }
+        Grant { via: ["blood_agents", "http", "tls.io"], caps: [.Fs, .Net] }
+        Grant { via: ["blood_tui", "tui"], caps: [.Env], allow_ffi: true }
+    ]
+}
